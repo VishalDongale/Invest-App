@@ -25,7 +25,9 @@ APP_CONFIG = {
     "device_name": "iPad",
     "ios_version": "26.0",
     "device_udid": None,   #
-    "bundle_id": "com.globatech.investbmqa",
+    #"bundle_id": "com.globatech.investbmqa",
+    "bundle_id": "com.brooksmacdonald.appuat",
+
     "outlook_id": "com.microsoft.Office.Outlook"
 }
 
