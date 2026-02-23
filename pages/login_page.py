@@ -104,3 +104,4 @@ class LoginPage(BasePage):
             except Exception:
                 print(f"{name} → NOT FOUND")
         print("✅ Test 002 PASSED\n")
+        print("✅ Test 002 PASSED\n")
